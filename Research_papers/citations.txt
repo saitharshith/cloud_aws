@@ -1,0 +1,17 @@
+[1]Emma, L. (2025). SERVERLESSAIARCHITECTURES: IMPLEMENTING EVENT-DRIVEN MACHINE LEARNING PIPELINES WITH AWS LAMBDAAND AZURE FUNCTIONS.
+[2]Enzo, N., & Chloe, L. (2024). Building a Robust Data Foundation for Generative AI in the Cloud with Serverless Architecture.
+[3]Arun, S., Tedla, M., & Vaidhyanathan, K. (2025, March). LLMs for Generation of Architectural Components: An Exploratory Empirical Study in the Serverless World. In 2025 IEEE 22nd International Conference on Software Architecture (ICSA) (pp. 25-36). IEEE.
+[4]Fu, Y., Xue, L., Huang, Y., Brabete, A. O., Ustiugov, D., Patel, Y., & Mai, L. (2024). {ServerlessLLM}:{Low-Latency} serverless inference for large language models. In 18th USENIX Symposium on Operating Systems Design and Implementation (OSDI 24) (pp. 135-153).
+[5]Jonnakuti, S. Real-Time AI with EventBridge and Step Functions: Intelligent Orchestration for Business Pipelines.
+[6]Zangana, H. M., Sallow, Z. B., & Omar, M. (2024). Cloud architectures for distributed serverless computing: A review of event-driven and function-as-a-service paradigms. International Journal of Artificial Intelligence & Robotics (IJAIR), 6(2), 57-64.
+[7]Jana, A. K. (2023). Framework for Automated Machine Learning Workflows: Building End-to-End MLOps Tools for Scalable Systems on AWS. J Artif Intell Mach Learn & Data Sci, 1(3), 575-579.
+[8]N. Shahidi, J. R. Gunasekaran and M. T. Kandemir, "Cross-Platform Performance Evaluation of Stateful Serverless Workflows," 2021 IEEE International Symposium on Workload Characterization (IISWC), Storrs, CT, USA, 2021, pp. 63-73, doi: 10.1109/IISWC53511.2021.00017.
+[9]Syeda, N., Shah, H., Singh, R., Jaju, S., Kumar, S., Chhabra, G., & Spichkova, M. (2025). Analysis of cost-efficiency of serverless approaches. arXiv preprint arXiv:2506.05836.
+[10]Hodak, M., Ellison, D., Van Buren, C., Jiang, X., Dholakia, A. (2024). Benchmarking Large Language Models: Opportunities and Challenges. In: Nambiar, R., Poess, M. (eds) Performance Evaluation and Benchmarking. TPCTC 2023. Lecture Notes in Computer Science, vol 14247. Springer, Cham. https://doi.org/10.1007/978-3-031-68031-1_6
+[11]D. De Silva and L. Hewawasam, "The Impact of Software Testing on Serverless Applications," in IEEE Access, vol. 12, pp. 51086-51099, 2024, doi: 10.1109/ACCESS.2024.3384459.
+[12]Allam, H. (2024). Cloud-Native Reliability: Applying SRE to Serverless and Event-Driven Architectures. International Journal of Artificial Intelligence, Data Science, and Machine Learning, 5(3), 68-79.
+[13]Zangana, H. M., Sallow, Z. B., & Omar, M. (2024). Cloud architectures for distributed serverless computing: A review of event-driven and function-as-a-service paradigms. International Journal of Artificial Intelligence & Robotics (IJAIR), 6(2), 57-64.
+
+
+
+
